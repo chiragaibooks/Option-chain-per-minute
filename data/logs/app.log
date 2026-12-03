@@ -23510,3 +23510,16 @@ KeyError: 'expiryDates'
 2026-12-03 08:50:42,132 - INFO - src.database - Option DB initialised: data/option_chain.db
 2026-12-03 08:50:42,139 - INFO - src.database - [NIFTY50] Stored 751 option rows
 2026-12-03 08:50:42,140 - INFO - __main__ - === Done ===
+2026-12-03 08:51:30,739 - INFO - __main__ - === NIFTY50 option chain fetch starting ===
+2026-12-03 08:51:31,090 - INFO - src.option_chain.nse_scraper - [get_spot] yfinance spot: 25588.10
+2026-12-03 08:51:34,601 - INFO - src.option_chain.nse_scraper - [NIFTY50] nselib expiries: ['08-Dec-2026', '15-Dec-2026', '22-Dec-2026', '29-Dec-2026']
+2026-12-03 08:51:34,601 - INFO - __main__ - Spot: 25588.10  Expiries: ['08-Dec-2026', '15-Dec-2026', '22-Dec-2026', '29-Dec-2026']
+2026-12-03 08:51:38,257 - INFO - src.option_chain.nse_scraper - [NIFTY50] nselib expiries: ['08-Dec-2026', '15-Dec-2026', '22-Dec-2026', '29-Dec-2026']
+2026-12-03 08:51:39,650 - INFO - src.option_chain.nse_scraper - [NIFTY50] v3 API expiry=08-Dec-2026 status=200 spot=25589.10 rows=134
+2026-12-03 08:51:40,857 - INFO - src.option_chain.nse_scraper - [NIFTY50] v3 API expiry=15-Dec-2026 status=200 spot=25587.80 rows=118
+2026-12-03 08:51:42,015 - INFO - src.option_chain.nse_scraper - [NIFTY50] v3 API expiry=22-Dec-2026 status=200 spot=25586.60 rows=118
+2026-12-03 08:51:43,318 - INFO - src.option_chain.nse_scraper - [NIFTY50] v3 API expiry=29-Dec-2026 status=200 spot=25589.10 rows=191
+2026-12-03 08:51:43,465 - INFO - src.option_chain.nse_scraper - [NIFTY50] Live total: 751 rows written, 371 skipped
+2026-12-03 08:51:43,470 - INFO - src.database - Option DB initialised: data/option_chain.db
+2026-12-03 08:51:43,477 - INFO - src.database - [NIFTY50] Stored 751 option rows
+2026-12-03 08:51:43,477 - INFO - __main__ - === Done ===
