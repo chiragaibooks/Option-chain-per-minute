@@ -23129,3 +23129,20 @@ KeyError: 'expiryDates'
 2026-12-03 08:20:11,764 - INFO - src.database - Option DB initialised: data/option_chain.db
 2026-12-03 08:20:11,772 - INFO - src.database - [NIFTY50] Stored 742 option rows
 2026-12-03 08:20:11,772 - INFO - __main__ - === Done ===
+2026-12-03 08:21:00,725 - INFO - __main__ - === NIFTY50 option chain fetch starting ===
+2026-12-03 08:21:01,219 - INFO - src.option_chain.nse_scraper - [get_spot] yfinance spot: 25601.45
+2026-12-03 08:21:05,563 - INFO - src.option_chain.nse_scraper - [NIFTY50] nselib expiries: ['08-Dec-2026', '15-Dec-2026', '22-Dec-2026', '29-Dec-2026']
+2026-12-03 08:21:05,563 - INFO - __main__ - Spot: 25601.45  Expiries: ['08-Dec-2026', '15-Dec-2026', '22-Dec-2026', '29-Dec-2026']
+2026-12-03 08:22:30,737 - INFO - __main__ - === NIFTY50 option chain fetch starting ===
+2026-12-03 08:22:31,130 - INFO - src.option_chain.nse_scraper - [get_spot] yfinance spot: 25609.40
+2026-12-03 08:22:34,197 - INFO - src.option_chain.nse_scraper - [NIFTY50] nselib expiries: ['08-Dec-2026', '15-Dec-2026', '22-Dec-2026', '29-Dec-2026']
+2026-12-03 08:22:34,197 - INFO - __main__ - Spot: 25609.40  Expiries: ['08-Dec-2026', '15-Dec-2026', '22-Dec-2026', '29-Dec-2026']
+2026-12-03 08:22:36,958 - INFO - src.option_chain.nse_scraper - [NIFTY50] nselib expiries: ['08-Dec-2026', '15-Dec-2026', '22-Dec-2026', '29-Dec-2026']
+2026-12-03 08:22:37,914 - INFO - src.option_chain.nse_scraper - [NIFTY50] v3 API expiry=08-Dec-2026 status=200 spot=25602.45 rows=134
+2026-12-03 08:22:39,118 - INFO - src.option_chain.nse_scraper - [NIFTY50] v3 API expiry=15-Dec-2026 status=200 spot=25611.05 rows=118
+2026-12-03 08:22:40,212 - INFO - src.option_chain.nse_scraper - [NIFTY50] v3 API expiry=22-Dec-2026 status=200 spot=25604.25 rows=118
+2026-12-03 08:22:41,396 - INFO - src.option_chain.nse_scraper - [NIFTY50] v3 API expiry=29-Dec-2026 status=200 spot=25604.25 rows=191
+2026-12-03 08:22:41,545 - INFO - src.option_chain.nse_scraper - [NIFTY50] Live total: 743 rows written, 379 skipped
+2026-12-03 08:22:41,550 - INFO - src.database - Option DB initialised: data/option_chain.db
+2026-12-03 08:22:41,559 - INFO - src.database - [NIFTY50] Stored 743 option rows
+2026-12-03 08:22:41,559 - INFO - __main__ - === Done ===
