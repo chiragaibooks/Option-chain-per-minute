@@ -26627,3 +26627,73 @@ requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-04 05:31:29,467 - WARNING - src.option_chain.nse_scraper - [NIFTY] No bhav rows for expiry 2026-12-10
 2026-12-04 05:31:29,467 - ERROR - src.option_chain.nse_scraper - [NIFTY50] All option chain sources failed
 2026-12-04 05:31:29,470 - ERROR - __main__ - Empty option chain — aborting
+2026-12-04 05:32:27,184 - INFO - __main__ - === NIFTY50 option chain fetch starting ===
+2026-12-04 05:32:27,629 - INFO - src.option_chain.nse_scraper - [get_spot] yfinance spot: 25765.10
+2026-12-04 05:32:28,018 - WARNING - src.option_chain.nse_scraper - [NIFTY50] nselib expiry fetch failed
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/simplejson/__init__.py", line 518, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/simplejson/decoder.py", line 400, in decode
+    obj, end = self.raw_decode(s)
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/simplejson/decoder.py", line 430, in raw_decode
+    return self.scan_once(s, idx=_w(s, idx).end())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+simplejson.errors.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/Option-chain-per-minute/Option-chain-per-minute/src/option_chain/nse_scraper.py", line 340, in get_expiry_dates
+    data     = derivatives.expiry_dates_option_index()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/nselib/derivatives/derivative_data.py", line 570, in expiry_dates_option_index
+    ).json()
+      ^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-04 05:32:28,021 - INFO - __main__ - Spot: 25765.10  Expiries: ['10-Dec-2026', '17-Dec-2026', '24-Dec-2026', '31-Dec-2026']
+2026-12-04 05:32:28,188 - WARNING - src.option_chain.nse_scraper - [NIFTY50] nselib expiry fetch failed
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/simplejson/__init__.py", line 518, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/simplejson/decoder.py", line 400, in decode
+    obj, end = self.raw_decode(s)
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/simplejson/decoder.py", line 430, in raw_decode
+    return self.scan_once(s, idx=_w(s, idx).end())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+simplejson.errors.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/Option-chain-per-minute/Option-chain-per-minute/src/option_chain/nse_scraper.py", line 340, in get_expiry_dates
+    data     = derivatives.expiry_dates_option_index()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/nselib/derivatives/derivative_data.py", line 570, in expiry_dates_option_index
+    ).json()
+      ^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-04 05:32:28,377 - WARNING - src.option_chain.nse_scraper - [NIFTY50] v3 API failed for expiry=10-Dec-2026: Expecting value: line 1 column 1 (char 0)
+2026-12-04 05:32:28,547 - WARNING - src.option_chain.nse_scraper - [NIFTY50] v3 API failed for expiry=17-Dec-2026: Expecting value: line 1 column 1 (char 0)
+2026-12-04 05:32:28,721 - WARNING - src.option_chain.nse_scraper - [NIFTY50] v3 API failed for expiry=24-Dec-2026: Expecting value: line 1 column 1 (char 0)
+2026-12-04 05:32:28,899 - WARNING - src.option_chain.nse_scraper - [NIFTY50] v3 API failed for expiry=31-Dec-2026: Expecting value: line 1 column 1 (char 0)
+2026-12-04 05:32:28,899 - INFO - src.option_chain.nse_scraper - [NIFTY50] Live total: 0 rows written, 0 skipped
+2026-12-04 05:32:28,900 - INFO - src.option_chain.nse_scraper - [NIFTY50] Falling back to bhav copy
+2026-12-04 05:32:28,900 - INFO - src.option_chain.nse_scraper - [NIFTY50] Trying bhav copy for 04-12-2026
+2026-12-04 05:32:29,363 - INFO - src.option_chain.nse_scraper - [NIFTY50] Trying bhav copy for 03-12-2026
+2026-12-04 05:32:29,657 - WARNING - src.option_chain.nse_scraper - [NIFTY] No bhav rows for expiry 2026-12-10
+2026-12-04 05:32:29,657 - ERROR - src.option_chain.nse_scraper - [NIFTY50] All option chain sources failed
+2026-12-04 05:32:29,660 - ERROR - __main__ - Empty option chain — aborting
